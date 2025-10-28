@@ -5,8 +5,6 @@ description: This resource contains information related to semiclassical equatio
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/a558f96f21ddb9d59eb7666c18caedcf_lecture_20b.pdf
 file_size: 242789
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

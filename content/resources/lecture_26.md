@@ -5,8 +5,6 @@ description: This resource contains information related to heterostructures and 
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/b47ef8293a7fcf2d1649b6f8d4735d4d_lecture_26.pdf
 file_size: 314291
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

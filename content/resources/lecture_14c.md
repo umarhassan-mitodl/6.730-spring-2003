@@ -5,8 +5,6 @@ description: This resource contains information related to LCAo for 1d crystals,
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/614e2f5b455853c9e4b2465c795888a3_lecture_14c.pdf
 file_size: 3131778
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

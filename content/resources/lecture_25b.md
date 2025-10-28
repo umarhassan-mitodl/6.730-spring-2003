@@ -5,8 +5,6 @@ description: This resource contains information related to chemical potential an
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/40ca8dbb32deda877f06f8f329b04cc4_lecture_25b.pdf
 file_size: 417215
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

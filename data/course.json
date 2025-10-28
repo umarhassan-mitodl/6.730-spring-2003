@@ -39,7 +39,6 @@
     "website": "6-730-physics-for-solid-state-applications-spring-2003"
   },
   "course_title": "Physics for Solid-State Applications",
-  "hide_download": true,
   "course_description": "This course examines classical and quantum models of electrons and lattice vibrations in solids, emphasizing physical models for elastic properties, electronic transport, and heat capacity. Topics covered include: crystal lattices, electronic energy band structures, phonon dispersion relatons, effective mass theorem, semiclassical equations of motion, and impurity states in semiconductors, band structure and transport properties of selected semiconductors, and connection of quantum theory of solids with quasifermi levels and Boltzmann transport used in device modeling.\n",
   "department_numbers": [
     "6"
@@ -50,7 +49,6 @@
     "content": "cae1b1a4-47dd-31a6-763f-e14b1e6c0ba4",
     "website": "6-730-physics-for-solid-state-applications-spring-2003"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Lecture Notes",
     "Projects with Examples"

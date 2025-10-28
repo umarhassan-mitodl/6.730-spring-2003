@@ -4,8 +4,6 @@ description: ''
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/5b96b61fa8e79d9c426d1b331c023af7_lecture_27b.pdf
 file_size: 249247
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

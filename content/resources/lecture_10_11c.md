@@ -6,8 +6,6 @@ description: This resource contains information related to lattice waves in 3d c
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/32cc06d8d443f294470e31ca6a8294ad_lecture_10_11c.pdf
 file_size: 736102
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

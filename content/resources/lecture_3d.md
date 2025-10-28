@@ -5,8 +5,6 @@ description: This resource contains information related to metal as a free elect
 file: /courses/6-730-physics-for-solid-state-applications-spring-2003/34f62c18a645ac9d3773fdff679c5378_lecture_3d.pdf
 file_size: 515231
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
